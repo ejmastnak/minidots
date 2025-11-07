@@ -83,6 +83,9 @@ nnoremap BB :edit blah.md<CR>
 " Open file under cursor with sudoedit
 nnoremap SS :!sudoedit %c<CR>
 
+" Sync directory panes
+nnoremap SY :sync!<CR>
+
 " Create symbolic link to file selected in inactve pane
 nnoremap gL :!ln -s %C %d/%C:t || ln -s %C %d/%C:t.bak<CR>
 
