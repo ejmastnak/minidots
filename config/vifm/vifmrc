@@ -97,6 +97,12 @@ nnoremap A cw
 " Restart Vifm
 nnoremap RR :restart<CR>
 
+" Sync directory panes
+nnoremap SY :sync!<CR>
+
+" Make file under cursor executable
+nnoremap cx :!chmod +x %c<CR>
+
 " BEGIN FILE OPENING CONFIGURATION
 " ---------------------------------------------
 " Man page
