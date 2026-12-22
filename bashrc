@@ -21,8 +21,12 @@ alias artt="php artisan tinker"
 alias artmm="php artisan make:model"
 alias artrl="php artisan route:list"
 
-arttg() { php artisan test --group="$1" }
-arttf() { php artisan test --filter="$1" }
+arttg() {
+  php artisan test --group="$1"
+}
+arttf() {
+  php artisan test --filter="$1"
+}
 
 # --------------------------------------------------------------------------- #
 # Some config from default bashrc on Digital Ocean's Ubuntu 22.04 LTS bulid
